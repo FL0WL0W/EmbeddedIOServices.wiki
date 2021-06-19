@@ -74,6 +74,8 @@ void TIM_CC_IRQHandler()
     ReturnCallBack();
 }
 ```
+- Increment upper bits on timer overflow interrupt.
+- use the timer count for the Most Significant Bits (MSB) and set zeros for the Least Significant Bits (LSB)
 
 ### uint32_t GetTick()
 Returns the current tick of the timer. All timers are treated as 32 bit timers. 
