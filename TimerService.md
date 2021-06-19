@@ -11,6 +11,7 @@ Returns the speed of the timer in terms of the number of ticks per second.
 This will return the elapsed number of ticks between now and the lastTick.
 ### float GetElapsedTime(uint32_t lastTick)
 This will return the elapsed time between now and the lastTick. This is returned in seconds.
+
 ## Scheduling Functions
 ### void ScheduleCallBack(std::function<void()> callBack, uint32_t tick)
 This schedules a callBack to be executed at the input tick. This is for scheduling an infrequent callBack. This will not update a previously scheduled callBack. The callBack is not able to be unscheduled.
