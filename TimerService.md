@@ -16,7 +16,7 @@ The TimerService is a task scheduler that allows for multiple callbacks to be sc
 Returns the current tick of the timer. All timers are treated as 32 bit timers. This is a virtual function passed down to the underlying abstraction. See [Building a New Abstraction](https://github.com/FL0WL0W/EmbeddedIOServices/wiki/Building-a-New-Abstraction#TimerService) for how to achieve this with lower resolution timers.
 
 ### uint32_t GetTicksPerSecond()
-Returns the speed of the timer in terms of the number of ticks per second. This is a virtual function passed down to the underlying abstraction.
+Returns the speed of the timer in number of ticks per second. This is a virtual function passed down to the underlying abstraction.
 
 # <a name='SFDesc'></a>Scheduling Functions
 ### void ScheduleCallBack(std::function<void()> callBack, uint32_t tick)
