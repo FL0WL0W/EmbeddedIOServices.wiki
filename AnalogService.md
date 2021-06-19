@@ -25,7 +25,14 @@ IPwmService *_pwmService;
 ### Setup
 ```
  // Initialize LED pin
-_pwmService->InitPin(45, PinDirection::Out, 1000); //PC13 as Output 1khz PWM pin
- // Initialize button pin
+_pwmService->InitPin(45, PinDirection::Out, 100); //PC13 as Output 100 hz PWM pin
+ // Initialize analog pin
 _analogService->InitPin(0); //PA0 as Analog Input
+```
+### Loop
+```
+ // Read analog pin
+float inputVoltage = _analogService->ReadPin(0);
+ // Set PWM duty cycle to the input voltage
+_pwmService->WritePin(45, { 0.01, 0.01 * ( inputVoltage / 3.3 ) });
 ```
