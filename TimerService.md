@@ -1,7 +1,7 @@
 <!-- vscode-markdown-toc -->
   1. [Introduction](#Introduction)
-  2. [Public Function Descriptions](#FDesc)
-       [General Functions](#GFDesc)
+  2. [Public Function Descriptions](#FDesc) \
+       [General Functions](#GFDesc) \
        [Scheduling Functions](#SFDesc)
   3. [Examples](#Examples)
 
