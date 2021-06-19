@@ -49,6 +49,16 @@ This should write the period and pulse width to be output on the pin.
 
 #  5. <a name='TimerService'></a>Timer Service
 Information can be found in the [Timer Function Descriptions](https://github.com/FL0WL0W/EmbeddedIOServices/wiki/TimerService#FDesc) on how the Timer Service is used. However, the below functions are the only functions that need to be implemented in the abstraction. Note that the task scheduling is implemented by the interface. The underlying abstraction only needs to implement a single CallBack to ReturnCallBack, and does not need to implement the task scheduling. \
+
+### uint32_t GetTick()
+Returns the current tick of the timer. All timers are treated as 32 bit timers. See ScheduleCallBack function for how to implement lower resolution timers.
+
+### uint32_t GetTicksPerSecond()
+This should return the speed of the timer in number of ticks per second.
+
+### void ScheduleCallBack(uint32_t tick)
+This should call the protected function ReturnCallBack() at the input tick. If the input tick is before the current tick, ReturnCallBack imediately.\
+\
 All timers are treated as 32 bit timers. If the timer is less than 32 bits, there are a few solutions to increase the timers resolution.
 - If there is a counter with a higher resolution, the lower resolution timer interrupt can be used to interrupt close before the execution time. The higher resolution counter can be used in a while loop to wait for the exact execution time. See pseudo code below.
 ```
@@ -76,12 +86,3 @@ void TIM_CC_IRQHandler()
 ```
 - Increment upper bits on timer overflow interrupt.
 - use the timer count for the Most Significant Bits (MSB) and set zeros for the Least Significant Bits (LSB)
-
-### uint32_t GetTick()
-Returns the current tick of the timer. All timers are treated as 32 bit timers. 
-
-### uint32_t GetTicksPerSecond()
-This should return the speed of the timer in number of ticks per second.
-
-### void ScheduleCallBack(uint32_t tick)
-This should call the protected function ReturnCallBack() at the input tick. If the input tick is before the current tick, ReturnCallBack imediately.
