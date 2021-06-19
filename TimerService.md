@@ -1,6 +1,6 @@
 <!-- vscode-markdown-toc -->
   1. [Introduction](#Introduction)
-  2. [Public Function Descriptions](#FDesc) \
+  2. [Function Descriptions](#FDesc) \
      &nbsp;&nbsp;[General Functions](#GFDesc) \
      &nbsp;&nbsp;[Scheduling Functions](#SFDesc)
   3. [Examples](#Examples) \
@@ -9,7 +9,7 @@
 #  1. <a name='Introduction'></a>Introduction
 The TimerService is a task scheduler that allows for multiple callbacks to be scheduled on a single timer compare register.
 
-#  2. <a name='FDesc'></a>Public Function Descriptions
+#  2. <a name='FDesc'></a>Function Descriptions
 
 # <a name='GFDesc'></a>General Functions
 ### uint32_t GetTick()
