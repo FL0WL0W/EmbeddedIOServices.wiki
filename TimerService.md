@@ -26,7 +26,7 @@ This schedules a task to be executed at the input tick. This is for scheduling m
 This unschedules a task that was previously scheduled.
 
 # Examples
-Below is an example to blink an LED
+## Blink LED
 ### Declaration and CallBack Function
 ```
 ITimerService *_timerService;
