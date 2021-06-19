@@ -2,7 +2,7 @@
   1. [Introduction](#Introduction)
   2. [Public Function Descriptions](#FDesc)
   3. [Examples](#Examples) \
-     &nbsp;&nbsp;[Change LED with button Interrupt](#BlinkLED)
+     &nbsp;&nbsp;[Change LED brightness with Input PulseWidth](#BlinkLED)
 
 #  1. <a name='Introduction'></a>Introduction
 The PwmService is a basic hardware abstraction to Read and Write to PWM pins. All functions are passed down to the underlying abstraction.
@@ -19,22 +19,22 @@ Returns the period and the pulse width of the pin.
 Writes the period and pulse width to be output on the pin.
 
 #  3. <a name='Examples'></a>Examples
-# <a name='BlinkLED'></a>Change LED with button Interrupt
-### Declaration and CallBack Function
+# <a name='BlinkLED'></a>Change LED brightness with Input PulseWidth
+### Declaration
 ```
-IDigitalService *_digitalService;
-void buttonInterrupt()
-{
-     // set LED pin to the state of PA0
-    _digitalService->WritePin(45, _digitalService->ReadPin(0)); //PC13 = PA0
-}
+IPwmService *_pwmService;
 ```
 ### Setup
 ```
  // Initialize LED pin
-_digitalService->InitPin(45, PinDirection::Out); //PC13 as Output
- // Initialize button pin
-_digitalService->InitPin(0, PinDirection::In); //PA0 as Input
- // Setup interrupt callback
-_digitalService->AttachInterrupt(0, &buttonInterrupt); //PA0
+_pwmService->InitPin(45, PinDirection::Out, 100); //PC13 as Output 100 hz PWM pin
+ // Initialize input pin
+_pwmService->InitPin(0, PinDirection::Out, 100); //PA0 as Input 10 hz PWM pin
+```
+### Loop
+```
+ // Read pwm pin
+PwmValue inputPwm = _pwmService->ReadPin(0);
+ // Set PWM duty cycle to the [pulsewidth range between 0.01 and 0.09
+_pwmService->WritePin(45, { 0.01, 0.1 * inputPwm.PulseWidth });
 ```
