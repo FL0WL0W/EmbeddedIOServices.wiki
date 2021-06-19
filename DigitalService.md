@@ -22,7 +22,7 @@ Writes a value of either High (true) or Low (false) to the pin.
 Attaches an interrupt to any changing event on the pin. Perform a ReadPin to check the state. Calling this function with a new callBack will overwrite any existing callBack.
 
 ### void DetachInterrupt(uint16_t pin)
-Detach any intterupt from the pin.
+Detach any interrupt from the pin.
 
 #  3. <a name='Examples'></a>Examples
 # <a name='BlinkLED'></a>Change LED with button Interrupt
