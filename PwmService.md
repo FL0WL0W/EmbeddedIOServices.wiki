@@ -29,7 +29,7 @@ IPwmService *_pwmService;
  // Initialize LED pin
 _pwmService->InitPin(45, PinDirection::Out, 100); //PC13 as Output 100 hz PWM pin
  // Initialize input pin
-_pwmService->InitPin(0, PinDirection::Out, 100); //PA0 as Input 10 hz PWM pin
+_pwmService->InitPin(0, PinDirection::In, 100); //PA0 as Input 10 hz PWM pin
 ```
 ### Loop
 ```
