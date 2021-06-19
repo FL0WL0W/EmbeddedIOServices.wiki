@@ -29,28 +29,28 @@ This unschedules a task that was previously scheduled.
 Below is an example to blink an LED
 ### Declaration and CallBack Function
 `
-ITimerService *_timerService;
-IDigitalService *_digitalService;
-bool val = false;
-void toggleLED()
-{
-  //set LED pin to val
-  _digitalService->WritePin(45, val); //PC13
-  //toggle val
-  val = !val;
-}
-Task toggleLEDTask = Task(&toggleLED);
+    ITimerService *_timerService;
+    IDigitalService *_digitalService;
+    bool val = false;
+    void toggleLED()
+    {
+        //set LED pin to val
+        _digitalService->WritePin(45, val); //PC13
+        //toggle val
+        val = !val;
+    }
+    Task toggleLEDTask = Task(&toggleLED);
 `
 ### Setup
 `
-  //Initialize LED pin
-  _digitalService->InitPin(45, PinDirection::Out); //PC13 as Output
-  //Setup first execution of task to be now + 1 second
-  _timerService->ScheduleTask(&toggleLEDTask, _timerService->GetTick() + _timerService->GetTicksPerSecond());
+    //Initialize LED pin
+    _digitalService->InitPin(45, PinDirection::Out); //PC13 as Output
+    //Setup first execution of task to be now + 1 second
+    _timerService->ScheduleTask(&toggleLEDTask, _timerService->GetTick() + _timerService->GetTicksPerSecond());
 `
 ### Loop
 `
-  //if the task has been executed and is no longer scheduled, rescheduled the task for 1 second after the previous scheduled time.
-  if(!toggleLEDTask.Scheduled)
-    _timerService->ScheduleTask(&toggleLEDTask, toggleLEDTask.Tick + _timerService->GetTicksPerSecond());
+    //if the task has been executed and is no longer scheduled, rescheduled the task for 1 second after the previous scheduled time.
+    if(!toggleLEDTask.Scheduled)
+        _timerService->ScheduleTask(&toggleLEDTask, toggleLEDTask.Tick + _timerService->GetTicksPerSecond());
 `
