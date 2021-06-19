@@ -35,6 +35,6 @@ _pwmService->InitPin(0, PinDirection::In, 100); //PA0 as Input 10 hz PWM pin
 ```
  // Read pwm pin
 PwmValue inputPwm = _pwmService->ReadPin(0);
- // Set PWM duty cycle to the pulsewidth range between 0.01 and 0.09
+ // Set PWM duty cycle to the input pulsewidth ranging between 0.01 and 0.09
 _pwmService->WritePin(45, { 0.01, 0.1 * inputPwm.PulseWidth });
 ```
