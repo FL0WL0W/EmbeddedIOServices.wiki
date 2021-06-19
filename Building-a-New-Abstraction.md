@@ -49,3 +49,9 @@ This should write the period and pulse width to be output on the pin.
 
 #  5. <a name='TimerService'></a>Timer Service
 Information can be found in the [Timer Function Descriptions](https://github.com/FL0WL0W/EmbeddedIOServices/wiki/TimerService#FDesc) on how the Timer Service is used. However, the below functions are the only functions that need to be implemented in the abstraction.
+
+### uint32_t GetTick()
+Returns the current tick of the timer. All timers are treated as 32 bit timers. ...
+
+### uint32_t GetTicksPerSecond()
+This should return the speed of the timer in number of ticks per second.
