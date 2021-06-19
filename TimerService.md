@@ -54,7 +54,7 @@ _timerService->ScheduleTask(&toggleLEDTask, _timerService->GetTick() + _timerSer
 ### Loop
 ```
  // if the task has been executed and is no longer scheduled, 
- // rescheduled the task for 1 second after the previous scheduled time.
+ // reschedule the task for 1 second after the previous scheduled time.
 if(!toggleLEDTask.Scheduled)
     _timerService->ScheduleTask(&toggleLEDTask, toggleLEDTask.Tick + _timerService->GetTicksPerSecond());
 ```
