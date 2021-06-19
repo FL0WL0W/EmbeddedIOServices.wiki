@@ -1,13 +1,13 @@
 <!-- vscode-markdown-toc -->
   1. [Introduction](#Introduction)
-  2. [Public Function Descriptions](#FDesc)
+  2. [Function Descriptions](#FDesc)
   3. [Examples](#Examples) \
      &nbsp;&nbsp;[Change LED brightness with Analog Input](#BlinkLED)
 
 #  1. <a name='Introduction'></a>Introduction
 The AnalogService is a basic hardware abstraction to Read analog pins. All functions are passed down to the underlying abstraction.
 
-#  2. <a name='FDesc'></a>Public Function Descriptions
+#  2. <a name='FDesc'></a>Function Descriptions
 
 ### void InitPin(uint16_t pin)
 Initializes a pin as an analog input.
