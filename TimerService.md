@@ -28,7 +28,7 @@ This unschedules a task that was previously scheduled.
 # Examples
 Below is an example to blink an LED
 ### Declaration and CallBack Function
-`
+<code>
     ITimerService *_timerService;
     IDigitalService *_digitalService;
     bool val = false;
@@ -40,7 +40,7 @@ Below is an example to blink an LED
         val = !val;
     }
     Task toggleLEDTask = Task(&toggleLED);
-`
+</code>
 ### Setup
 `
     //Initialize LED pin
