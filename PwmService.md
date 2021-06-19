@@ -1,13 +1,13 @@
 <!-- vscode-markdown-toc -->
   1. [Introduction](#Introduction)
-  2. [Public Function Descriptions](#FDesc)
+  2. [Function Descriptions](#FDesc)
   3. [Examples](#Examples) \
      &nbsp;&nbsp;[Change LED brightness with Input PulseWidth](#BlinkLED)
 
 #  1. <a name='Introduction'></a>Introduction
 The PwmService is a basic hardware abstraction to Read and Write to PWM pins. All functions are passed down to the underlying abstraction.
 
-#  2. <a name='FDesc'></a>Public Function Descriptions
+#  2. <a name='FDesc'></a>Function Descriptions
 
 ### void InitPin(uint16_t pin, PinDirection direction, uint16_t minFreqeuncy)
 Initializes a pin in the selected direction, either In or Out. Configuring the pin as In will set the pin as a high impedance input. minFrequency is the minimum frequency expected to either be output, or read in. That is used to setup the timer appropriately.
