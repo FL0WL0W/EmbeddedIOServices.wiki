@@ -34,23 +34,24 @@ IDigitalService *_digitalService;
 bool val = false;
 void toggleLED()
 {
-    //set LED pin to val
+     // set LED pin to val
     _digitalService->WritePin(45, val); //PC13
-    //toggle val
+     // toggle val
     val = !val;
 }
 Task toggleLEDTask = Task(&toggleLED);
 ```
 ### Setup
 ```
-//Initialize LED pin
+ // Initialize LED pin
 _digitalService->InitPin(45, PinDirection::Out); //PC13 as Output
-//Setup first execution of task to be now + 1 second
+ // Setup first execution of task to be now + 1 second
 _timerService->ScheduleTask(&toggleLEDTask, _timerService->GetTick() + _timerService->GetTicksPerSecond());
 ```
 ### Loop
 ```
-//if the task has been executed and is no longer scheduled, rescheduled the task for 1 second after the previous scheduled time.
+ // if the task has been executed and is no longer scheduled, 
+ // rescheduled the task for 1 second after the previous scheduled time.
 if(!toggleLEDTask.Scheduled)
     _timerService->ScheduleTask(&toggleLEDTask, toggleLEDTask.Tick + _timerService->GetTicksPerSecond());
 ```
