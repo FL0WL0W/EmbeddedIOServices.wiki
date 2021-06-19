@@ -4,20 +4,21 @@
      &nbsp;&nbsp;[General Functions](#GFDesc) \
      &nbsp;&nbsp;[Scheduling Functions](#SFDesc)
   3. [Examples](#Examples)
+     &nbsp;&nbsp;[Blink LED](#BlinkLED) \
 
 #  1. <a name='Introduction'></a>Introduction
 The TimerService is a task scheduler that allows for multiple callbacks to be scheduled on a single timer compare register.
 
 #  2. <a name='FDesc'></a>Public Function Descriptions
 
-## <a name='GFDesc'></a>General Functions
+# <a name='GFDesc'></a>General Functions
 ### uint32_t GetTick()
 Returns the current tick of the timer. All timers are treated as 32 bit timers. This is a virtual function passed down to the underlying abstraction. See the Building an Abstraction page for how to achieve this with lower resolution timers.
 
 ### uint32_t GetTicksPerSecond()
 Returns the speed of the timer in terms of the number of ticks per second. This is a virtual function passed down to the underlying abstraction.
 
-## <a name='SFDesc'></a>Scheduling Functions
+# <a name='SFDesc'></a>Scheduling Functions
 ### void ScheduleCallBack(std::function<void()> callBack, uint32_t tick)
 This schedules a callBack to be executed at the input tick. This is for scheduling an infrequent callBack. This will not update a previously scheduled callBack. The callBack is not able to be unscheduled.
 
@@ -28,7 +29,7 @@ This schedules a task to be executed at the input tick. This is for scheduling m
 This unschedules a task that was previously scheduled.
 
 #  3. <a name='Examples'></a>Examples
-## Blink LED
+# <a name='BlinkLED'></a>Blink LED
 ### Declaration and CallBack Function
 ```
 ITimerService *_timerService;
