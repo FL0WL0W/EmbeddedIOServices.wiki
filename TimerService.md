@@ -3,8 +3,8 @@
   2. [Public Function Descriptions](#FDesc) \
      &nbsp;&nbsp;[General Functions](#GFDesc) \
      &nbsp;&nbsp;[Scheduling Functions](#SFDesc)
-  3. [Examples](#Examples)
-     &nbsp;&nbsp;[Blink LED](#BlinkLED) \
+  3. [Examples](#Examples) \
+     &nbsp;&nbsp;[Blink LED](#BlinkLED)
 
 #  1. <a name='Introduction'></a>Introduction
 The TimerService is a task scheduler that allows for multiple callbacks to be scheduled on a single timer compare register.
