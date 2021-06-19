@@ -8,7 +8,7 @@ Currently supported abstractions
 
 [Home](https://github.com/FL0WL0W/EmbeddedIOServices/wiki)
 
-* <details>
+<details>
   <summary>Interface</summary>
 
     * [Analog](https://github.com/FL0WL0W/EmbeddedIOServices/wiki/AnalogService)
