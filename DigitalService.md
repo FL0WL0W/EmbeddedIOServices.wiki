@@ -1,13 +1,13 @@
 <!-- vscode-markdown-toc -->
   1. [Introduction](#Introduction)
-  2. [Public Function Descriptions](#FDesc)
+  2. [Function Descriptions](#FDesc)
   3. [Examples](#Examples) \
      &nbsp;&nbsp;[Change LED with button Interrupt](#BlinkLED)
 
 #  1. <a name='Introduction'></a>Introduction
 The DigitalService is a basic hardware abstraction to Read and Write to digital pins as well as attach interrupts. All functions are passed down to the underlying abstraction. Internal pullup settings should be setup in the abstraction based on the hardware implementation.
 
-#  2. <a name='FDesc'></a>Public Function Descriptions
+#  2. <a name='FDesc'></a>Function Descriptions
 
 ### void InitPin(uint16_t pin, PinDirection direction)
 Initializes a pin in the selected direction, either In or Out. Configuring the pin as In will set the pin as a high impedance input.
