@@ -19,6 +19,7 @@ Returns the current tick of the timer. All timers are treated as 32 bit timers. 
 Returns the speed of the timer in number of ticks per second. This is a virtual function passed down to the underlying abstraction.
 
 # <a name='SFDesc'></a>Scheduling Functions
+By default, Tasks are not allowed to be scheduled during a callBack. If this is required, add #define ALLOW_TASK_TO_SCHEDULE_IN_CALLBACK
 ### void ScheduleCallBack(std::function<void()> callBack, uint32_t tick)
 This schedules a callBack to be executed at the input tick. This is for scheduling an infrequent callBack. This will not update a previously scheduled callBack. The callBack is not able to be unscheduled.
 
