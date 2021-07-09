@@ -23,14 +23,14 @@ IAnalogService *_analogService;
 IPwmService *_pwmService;
 ```
 ### Setup
-```c
+```c++
  // Initialize LED pin
 _pwmService->InitPin(45, PinDirection::Out, 100); //PC13 as Output 100 hz PWM pin
  // Initialize analog pin
 _analogService->InitPin(0); //PA0 as Analog Input
 ```
 ### Loop
-```c
+```c++
  // Read analog pin
 float inputVoltage = _analogService->ReadPin(0);
  // Set PWM duty cycle to the input voltage
