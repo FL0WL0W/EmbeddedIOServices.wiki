@@ -18,7 +18,7 @@ Returns the value of the pin normalized to the voltage level of the input.
 #  3. <a name='Examples'></a>Examples
 # <a name='BlinkLED'></a>Change LED brightness with Analog Input
 ### Declaration
-```c
+```c++
 IAnalogService *_analogService;
 IPwmService *_pwmService;
 ```
