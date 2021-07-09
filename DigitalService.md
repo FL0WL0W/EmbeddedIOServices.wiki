@@ -27,7 +27,7 @@ Detach any interrupt from the pin.
 #  3. <a name='Examples'></a>Examples
 # <a name='BlinkLED'></a>Change LED with button Interrupt
 ### Declaration and CallBack Function
-```
+```c++
 IDigitalService *_digitalService;
 void buttonInterrupt()
 {
@@ -36,7 +36,7 @@ void buttonInterrupt()
 }
 ```
 ### Setup
-```
+```c++
  // Initialize LED pin
 _digitalService->InitPin(45, PinDirection::Out); //PC13 as Output
  // Initialize button pin
