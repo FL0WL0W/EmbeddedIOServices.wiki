@@ -61,7 +61,7 @@ This should call the protected function ReturnCallBack() at the input tick. If t
 \
 All timers are treated as 32 bit timers. If the timer is less than 32 bits, there are a few solutions to increase the timers resolution.
 - If there is a counter with a higher resolution, the lower resolution timer interrupt can be used to interrupt close before the execution time. The higher resolution counter can be used in a while loop to wait for the exact execution time. See pseudo code below.
-```
+```c++
 TIM //coarse timer 10uS per tick (100khz)
 DCNT //fine timer 0.1uS per tick (10Mhz)
 uint32_t _callTick;
