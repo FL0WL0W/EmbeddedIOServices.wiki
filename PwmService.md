@@ -21,18 +21,18 @@ Writes the period and pulse width to be output on the pin.
 #  3. <a name='Examples'></a>Examples
 # <a name='BlinkLED'></a>Change LED brightness with Input PulseWidth
 ### Declaration
-```
+```c++
 IPwmService *_pwmService;
 ```
 ### Setup
-```
+```c++
  // Initialize LED pin
 _pwmService->InitPin(45, PinDirection::Out, 100); //PC13 as Output 100 hz PWM pin
  // Initialize input pin
 _pwmService->InitPin(0, PinDirection::In, 100); //PA0 as Input 10 hz PWM pin
 ```
 ### Loop
-```
+```c++
  // Read pwm pin
 PwmValue inputPwm = _pwmService->ReadPin(0);
  // Set PWM duty cycle to the input pulsewidth ranging between 0.01 and 0.09
