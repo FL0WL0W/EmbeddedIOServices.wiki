@@ -18,19 +18,19 @@ Returns the value of the pin normalized to the voltage level of the input.
 #  3. <a name='Examples'></a>Examples
 # <a name='BlinkLED'></a>Change LED brightness with Analog Input
 ### Declaration
-```
+```c
 IAnalogService *_analogService;
 IPwmService *_pwmService;
 ```
 ### Setup
-```
+```c
  // Initialize LED pin
 _pwmService->InitPin(45, PinDirection::Out, 100); //PC13 as Output 100 hz PWM pin
  // Initialize analog pin
 _analogService->InitPin(0); //PA0 as Analog Input
 ```
 ### Loop
-```
+```c
  // Read analog pin
 float inputVoltage = _analogService->ReadPin(0);
  // Set PWM duty cycle to the input voltage
