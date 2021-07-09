@@ -32,7 +32,7 @@ This unschedules a task that was previously scheduled.
 #  3. <a name='Examples'></a>Examples
 # <a name='BlinkLED'></a>Blink LED
 ### Declaration and CallBack Function
-```
+```c++
 ITimerService *_timerService;
 IDigitalService *_digitalService;
 bool val = false;
@@ -46,14 +46,14 @@ void toggleLED()
 Task toggleLEDTask = Task(&toggleLED);
 ```
 ### Setup
-```
+```c++
  // Initialize LED pin
 _digitalService->InitPin(45, PinDirection::Out); //PC13 as Output
  // Setup first execution of task to be now + 1 second
 _timerService->ScheduleTask(&toggleLEDTask, _timerService->GetTick() + _timerService->GetTicksPerSecond());
 ```
 ### Loop
-```
+```c++
  // if the task has been executed and is no longer scheduled, 
  // reschedule the task for 1 second after the previous scheduled time.
 if(!toggleLEDTask.Scheduled)
