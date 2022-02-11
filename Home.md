@@ -13,6 +13,9 @@ Welcome to the EmbeddedIOServices wiki!
   * [Timer](https://github.com/FL0WL0W/EmbeddedIOServices/wiki/TimerService)
     * [Function Descriptions](https://github.com/FL0WL0W/EmbeddedIOServices/wiki/TimerService#FDesc)
     * [Examples](https://github.com/FL0WL0W/EmbeddedIOServices/wiki/TimerService#Examples)
+  * [Communication](https://github.com/FL0WL0W/EmbeddedIOServices/wiki/CommunicationService)
+    * [Function Descriptions](https://github.com/FL0WL0W/EmbeddedIOServices/wiki/CommunicationService#FDesc)
+    * [Examples](https://github.com/FL0WL0W/EmbeddedIOServices/wiki/CommunicationService#Examples)
 * [Building a New Abstraction](https://github.com/FL0WL0W/EmbeddedIOServices/wiki/Building-a-New-Abstraction)
 
 EmbeddedIOServices is a hardware abstraction for the most common embedded tasks. It includes Digital I/O, ADC, PWM I/O and a task scheduling Timer service. The goal is to provide easy portability between micro controllers and between manufacturers. 
