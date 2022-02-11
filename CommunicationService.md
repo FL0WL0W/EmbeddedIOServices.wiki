@@ -1,7 +1,7 @@
 <!-- vscode-markdown-toc -->
   1. [Introduction](#Introduction)
-  2. [Function Descriptions](#FDesc) \
-  3. [Examples](#Examples) \
+  2. [Function Descriptions](#FDesc)
+  3. [Examples](#Examples)
 
 #  1. <a name='Introduction'></a>Introduction
 The CommunicationService is a basic abstraction that can be used to represent UART, USB CDC, CAN, etc.
