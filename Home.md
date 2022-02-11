@@ -18,7 +18,7 @@ Welcome to the EmbeddedIOServices wiki!
     * [Examples](https://github.com/FL0WL0W/EmbeddedIOServices/wiki/CommunicationService#Examples)
 * [Building a New Abstraction](https://github.com/FL0WL0W/EmbeddedIOServices/wiki/Building-a-New-Abstraction)
 
-EmbeddedIOServices is a hardware abstraction for the most common embedded tasks. It includes Digital I/O, ADC, PWM I/O and a task scheduling Timer service. The goal is to provide easy portability between micro controllers and between manufacturers. 
+EmbeddedIOServices is a hardware abstraction for the most common embedded tasks. It includes Digital I/O, ADC, PWM I/O, Communication and a task scheduling Timer service. The goal is to provide easy portability between micro controllers and between manufacturers. 
 
 Currently supported abstractions
 - STM32 microcontrollers built on top of the ST HAL
