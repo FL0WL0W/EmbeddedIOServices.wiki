@@ -11,4 +11,7 @@
   * [Timer](https://github.com/FL0WL0W/EmbeddedIOServices/wiki/TimerService)
     * [Function Descriptions](https://github.com/FL0WL0W/EmbeddedIOServices/wiki/TimerService#FDesc)
     * [Examples](https://github.com/FL0WL0W/EmbeddedIOServices/wiki/TimerService#Examples)
+  * [Communication](https://github.com/FL0WL0W/EmbeddedIOServices/wiki/CommunicationService)
+    * [Function Descriptions](https://github.com/FL0WL0W/EmbeddedIOServices/wiki/CommunicationService#FDesc)
+    * [Examples](https://github.com/FL0WL0W/EmbeddedIOServices/wiki/CommunicationService#Examples)
 * [Building a New Abstraction](https://github.com/FL0WL0W/EmbeddedIOServices/wiki/Building-a-New-Abstraction)
