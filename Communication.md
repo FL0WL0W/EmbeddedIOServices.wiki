@@ -2,7 +2,6 @@
   1. [Introduction](#Introduction)
   2. [Function Descriptions](#FDesc) \
   3. [Examples](#Examples) \
-     &nbsp;&nbsp;[Blink LED](#BlinkLED)
 
 #  1. <a name='Introduction'></a>Introduction
 The CommunicationService is a basic abstraction that can be used to represent UART, USB CDC, CAN, etc.
