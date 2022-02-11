@@ -8,6 +8,9 @@
 The CommunicationService is a basic abstraction that can be used to represent UART, USB CDC, CAN, etc.
 
 #  2. <a name='FDesc'></a>Function Descriptions
+### void Send(std::function<size_t(void *data, size_t length)> *callBack)
+This sends data on the communication bus.
+
 ### void RegisterReceiveCallBack(std::function<size_t(void *data, size_t length)> *callBack)
 This registers a callBack to be executed when the communication service receives data through the Receive function.
 
